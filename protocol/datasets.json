@@ -1,0 +1,384 @@
+{
+  "DomainNet100": {
+    "domains": [
+      "clipart",
+      "infograph",
+      "painting",
+      "quickdraw",
+      "real",
+      "sketch"
+    ],
+    "classes": [
+      "aircraft_carrier",
+      "airplane",
+      "alarm_clock",
+      "ambulance",
+      "angel",
+      "animal_migration",
+      "ant",
+      "anvil",
+      "apple",
+      "arm",
+      "asparagus",
+      "axe",
+      "backpack",
+      "banana",
+      "bandage",
+      "barn",
+      "baseball",
+      "baseball_bat",
+      "basket",
+      "basketball",
+      "bat",
+      "bathtub",
+      "beach",
+      "bear",
+      "beard",
+      "bed",
+      "bee",
+      "belt",
+      "bench",
+      "bicycle",
+      "binoculars",
+      "bird",
+      "birthday_cake",
+      "blackberry",
+      "blueberry",
+      "book",
+      "boomerang",
+      "bottlecap",
+      "bowtie",
+      "bracelet",
+      "brain",
+      "bread",
+      "bridge",
+      "broccoli",
+      "broom",
+      "bucket",
+      "bulldozer",
+      "bus",
+      "bush",
+      "butterfly",
+      "cactus",
+      "cake",
+      "calculator",
+      "calendar",
+      "camel",
+      "camera",
+      "camouflage",
+      "campfire",
+      "candle",
+      "cannon",
+      "canoe",
+      "car",
+      "carrot",
+      "castle",
+      "cat",
+      "ceiling_fan",
+      "cello",
+      "cell_phone",
+      "chair",
+      "chandelier",
+      "church",
+      "circle",
+      "clarinet",
+      "clock",
+      "cloud",
+      "coffee_cup",
+      "compass",
+      "computer",
+      "cookie",
+      "cooler",
+      "couch",
+      "cow",
+      "crab",
+      "crayon",
+      "crocodile",
+      "crown",
+      "cruise_ship",
+      "cup",
+      "diamond",
+      "dishwasher",
+      "diving_board",
+      "dog",
+      "dolphin",
+      "donut",
+      "door",
+      "dragon",
+      "dresser",
+      "drill",
+      "drums",
+      "duck"
+    ],
+    "counts": {
+      "V": 28064,
+      "A2": 27579,
+      "A1": 27762,
+      "T": 47942
+    },
+    "clients": {
+      "clipart": {
+        "V": 2195,
+        "A2": 2125,
+        "A1": 2051,
+        "T": 3740
+      },
+      "infograph": {
+        "V": 1944,
+        "A2": 1942,
+        "A1": 1915,
+        "T": 3349
+      },
+      "painting": {
+        "A2": 3603,
+        "A1": 3582,
+        "V": 3578,
+        "T": 6184
+      },
+      "quickdraw": {
+        "A2": 8747,
+        "V": 8841,
+        "A1": 8722,
+        "T": 15000
+      },
+      "real": {
+        "A2": 8467,
+        "V": 8752,
+        "A1": 8645,
+        "T": 14875
+      },
+      "sketch": {
+        "V": 2754,
+        "A2": 2695,
+        "A1": 2847,
+        "T": 4794
+      }
+    },
+    "sha256": "586c9848dd8d85f00b229d5e45d029c8e5152e3f5bc6578b59eb7a562cb35ef1"
+  },
+  "OfficeHome": {
+    "domains": [
+      "Art",
+      "Clipart",
+      "Product",
+      "Real_World"
+    ],
+    "classes": [
+      "Alarm_Clock",
+      "Backpack",
+      "Batteries",
+      "Bed",
+      "Bike",
+      "Bottle",
+      "Bucket",
+      "Calculator",
+      "Calendar",
+      "Candles",
+      "Chair",
+      "Clipboards",
+      "Computer",
+      "Couch",
+      "Curtains",
+      "Desk_Lamp",
+      "Drill",
+      "Eraser",
+      "Exit_Sign",
+      "Fan",
+      "File_Cabinet",
+      "Flipflops",
+      "Flowers",
+      "Folder",
+      "Fork",
+      "Glasses",
+      "Hammer",
+      "Helmet",
+      "Kettle",
+      "Keyboard",
+      "Knives",
+      "Lamp_Shade",
+      "Laptop",
+      "Marker",
+      "Monitor",
+      "Mop",
+      "Mouse",
+      "Mug",
+      "Notebook",
+      "Oven",
+      "Pan",
+      "Paper_Clip",
+      "Pen",
+      "Pencil",
+      "Postit_Notes",
+      "Printer",
+      "Push_Pin",
+      "Radio",
+      "Refrigerator",
+      "Ruler",
+      "Scissors",
+      "Screwdriver",
+      "Shelf",
+      "Sink",
+      "Sneakers",
+      "Soda",
+      "Speaker",
+      "Spoon",
+      "TV",
+      "Table",
+      "Telephone",
+      "ToothBrush",
+      "Toys",
+      "Trash_Can",
+      "Webcam"
+    ],
+    "counts": {
+      "A1": 3076,
+      "V": 3107,
+      "A2": 3034,
+      "T": 3093
+    },
+    "clients": {
+      "Art": {
+        "A1": 535,
+        "V": 459,
+        "A2": 438,
+        "T": 484
+      },
+      "Clipart": {
+        "A2": 856,
+        "V": 839,
+        "T": 854,
+        "A1": 847
+      },
+      "Product": {
+        "V": 945,
+        "A2": 842,
+        "A1": 858,
+        "T": 889
+      },
+      "Real_World": {
+        "A1": 836,
+        "V": 864,
+        "T": 866,
+        "A2": 898
+      }
+    },
+    "sha256": "bbec7099682a9c12e1d1373d11af0d4bcd2d0f1c32b5be374889fb35835656d0"
+  },
+  "PACS": {
+    "domains": [
+      "art_painting",
+      "cartoon",
+      "photo",
+      "sketch"
+    ],
+    "classes": [
+      "dog",
+      "elephant",
+      "giraffe",
+      "guitar",
+      "horse",
+      "house",
+      "person"
+    ],
+    "counts": {
+      "A1": 1722,
+      "A2": 1740,
+      "V": 1789,
+      "T": 3008
+    },
+    "clients": {
+      "art_painting": {
+        "A1": 348,
+        "A2": 361,
+        "V": 357,
+        "T": 618
+      },
+      "cartoon": {
+        "A1": 413,
+        "A2": 433,
+        "V": 423,
+        "T": 707
+      },
+      "photo": {
+        "A2": 284,
+        "A1": 298,
+        "V": 272,
+        "T": 503
+      },
+      "sketch": {
+        "V": 737,
+        "A2": 662,
+        "A1": 663,
+        "T": 1180
+      }
+    },
+    "sha256": "8778f48739d6e23810922dce5e5d0ea9c6a2e3845b51c1ffed1c1f3a773e2257"
+  },
+  "Office31": {
+    "domains": [
+      "amazon",
+      "dslr",
+      "webcam"
+    ],
+    "classes": [
+      "back_pack",
+      "bike",
+      "bike_helmet",
+      "bookcase",
+      "bottle",
+      "calculator",
+      "desk_chair",
+      "desk_lamp",
+      "desktop_computer",
+      "file_cabinet",
+      "headphones",
+      "keyboard",
+      "laptop_computer",
+      "letter_tray",
+      "mobile_phone",
+      "monitor",
+      "mouse",
+      "mug",
+      "paper_notebook",
+      "pen",
+      "phone",
+      "printer",
+      "projector",
+      "punchers",
+      "ring_binder",
+      "ruler",
+      "scissors",
+      "speaker",
+      "stapler",
+      "tape_dispenser",
+      "trash_can"
+    ],
+    "counts": {
+      "A1": 801,
+      "V": 847,
+      "A2": 823,
+      "T": 837
+    },
+    "clients": {
+      "amazon": {
+        "A1": 551,
+        "V": 574,
+        "A2": 550,
+        "T": 581
+      },
+      "dslr": {
+        "A1": 100,
+        "A2": 101,
+        "V": 108,
+        "T": 98
+      },
+      "webcam": {
+        "A1": 150,
+        "A2": 172,
+        "V": 165,
+        "T": 158
+      }
+    },
+    "sha256": "5dda2e99f7c68209ef258bfe5998bf8a33bdd6aeca12710f71edb036fd094702"
+  }
+}

@@ -1,0 +1,13 @@
+-r requirements.txt
+torchvision>=0.18
+Pillow>=10
+tqdm>=4
+ftfy>=6
+regex
+tensorboard>=2.12
+yacs==0.1.8
+tabulate
+PyYAML
+gdown
+scikit-learn
+timm
